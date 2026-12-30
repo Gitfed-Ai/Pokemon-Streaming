@@ -14,6 +14,10 @@ Pokémon Streaming is route stop 14 in Pokemon MuseAi Community by Git-FED. New 
 
 ![Pokémon Streaming cover](assets/cover.svg)
 
+## Gallery
+
+![Pokémon Streaming gallery card](assets/gallery.svg)
+
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
 
 ## Release
