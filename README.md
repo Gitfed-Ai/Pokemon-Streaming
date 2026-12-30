@@ -1,5 +1,3 @@
-![Pokémon Streaming cover](assets/cover.svg)
-
 # Pokémon Streaming
 
 ## Status
@@ -14,4 +12,10 @@ Kai Cenat, xQc, Kick to Twitch.
 
 Pokémon Streaming is route stop 14 in Pokemon MuseAi Community by Git-FED. New features into an old base, retro color GBA era, PC/mobile/emulator.
 
+![Pokémon Streaming cover](assets/cover.svg)
+
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
+
+## Release
+
+Release asset, when available, is the IPS patch only, never a ROM. No patch in this repository yet: patch pending, no release asset.
